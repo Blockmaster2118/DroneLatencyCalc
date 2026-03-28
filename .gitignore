@@ -1,0 +1,9 @@
+# FFmpeg binary (large file)
+ffmpeg.exe
+
+# RTSP server logs
+mediamtx.log
+
+# IDE files
+.vscode/
+.idea/
